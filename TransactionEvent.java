@@ -1,4 +1,4 @@
-package com.bank.account.event;
+package com.bank.transaction.event;
 
 import java.math.BigDecimal;
 
